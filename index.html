@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>首都医科大学 · 右安门实时 3D 移轴微缩沙盒</title>
+  </head>
+  <body>
+    <div id="canvas-root"></div>
+
+    <div id="loading-overlay">
+      <div class="loading-card">
+        <div class="loading-spinner"></div>
+        <div class="loading-title">首都医科大学 · 右安门微缩沙盒</div>
+        <div class="loading-sub" id="loading-status">正在构建真实地理剖面与程序化写实材质…</div>
+      </div>
+    </div>
+
+    <div id="landmarks-layer" class="hidden"></div>
+    <div id="hud-root"></div>
+
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>
